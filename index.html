@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en" class="loading">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home · COMET ’27 — IIT Roorkee’s Annual Career Odyssey</title>
+  <meta name="description" content="Join COMET ’27 at IIT Roorkee on 13–14 February 2027. Try the work before you choose the career." />
+  <link rel="icon" href="assets/icons/comet-emblem.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Outfit:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/design.css"><link rel="stylesheet" href="css/studio.css"><link rel="stylesheet" href="css/orbit.css"></head>
+<body id="top" class="index"><div id="loader"><div><strong>COMET <span>IITR</span></strong><p>Empowering Minds, Enabling Future</p><div class="rail"><div id="progress"></div></div><output id="pct">0%</output></div></div>
+  <!-- ======================================================================
+       HEADER — Minimal Nav Over Gradual Dark Top Gradient
+       ====================================================================== -->
+  <header class="header" id="site-header">
+    <div class="wrap header-row">
+      <a href="index.html" class="brand" aria-label="COMET ’27 Home">
+        <img src="assets/logos/comet-27-logo.png" alt="COMET ’27" />
+      </a>
+
+      <nav class="nav" id="main-nav" aria-label="Primary navigation"><a class="active" href="index.html">Home</a><a class="" href="workshops.html">Workshops</a><a class="" href="events.html">Events</a><a class="" href="members.html">Members</a><a class="" href="contact.html">Contact</a></nav>
+
+      <div class="header-cta"><button class="btn btn-sm js-register static-reg">Register</button><button type="button" class="menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="ic" viewBox="0 0 24 24"><path d="M5 8h14M5 16h14" /></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer" id="mobile-drawer"><a class="active" href="index.html">Home</a><a class="" href="workshops.html">Workshops</a><a class="" href="events.html">Events</a><a class="" href="members.html">Members</a><a class="" href="contact.html">Contact</a><a href="index.html#speakers">Speakers</a><a href="index.html#highlights">Highlights</a><a href="index.html#faq">FAQs</a></div>
+
+  <main><section class="hero" id="home">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <canvas id="comet-canvas" aria-hidden="true"></canvas>
+
+      <div class="wrap hero-content">
+        <p class="hero-odyssey">IIT Roorkee’s Annual Career Odyssey</p>
+
+        <h1 class="hero-logo">
+          <img src="assets/logos/comet-27-wordmark.png" alt="COMET ’27" />
+        </h1>
+
+        <p class="hero-tagline">
+          <span class="shine-text" data-text="Empowering minds, Enabling future">Empowering minds, <em>Enabling future</em></span>
+        </p>
+
+        <div class="hero-rest">
+          <button class="hero-meta js-save-date" title="Save the date" aria-label="Save 13–14 February 2027 to calendar">
+            <span><svg width="14" height="14" style="vertical-align:-2px;margin-right:5px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 11h18"/></svg>13–14 February 2027</span>
+            <span class="sep">·</span>
+            <span id="hero-countdown">--d : --h : --m : --s</span>
+          </button>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-brand js-register">Register Now<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+            <a href="events.html" class="btn btn-white">Explore events</a>
+          </div>
+
+          
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ====================================================================
+         MOTIVE — Entire Section + All 4 Numbers Fit Inside Single Viewport
+         ==================================================================== -->
+    <section class="band band-motive band-glow-right" id="about">
+      <div class="wrap">
+        <div class="motive-grid reveal">
+          <div class="motive-copy">
+            <span class="eyebrow">About COMET</span>
+            <h2 class="h2">Try the work before you choose the <em>career</em></h2>
+            <p class="lead">
+              COMET stands for Career Orientation and Mentorship for Emerging Talents. For two days, the Career Development Cell at IIT Roorkee brings students together with industry leaders, founders and creators. Take on a client brief, build a prototype or pitch your first venture.
+            </p>
+
+            
+          </div>
+
+          <div class="orbit-visual">
+            <canvas id="planet-canvas" tabindex="0" aria-label="Interactive 3D ringed planet with orbiting comet. Drag to rotate."></canvas>
+            
+          </div>
+        </div>
+
+        <div class="experience"><h2 class="h2 center reveal">Explore. <em>Experience.</em> Evolve.</h2><div class="paths">
+              <a href="events.html?category=competitions" class="path-card reveal">
+                <canvas class="sculpture" data-shape="0" aria-hidden="true"></canvas>
+                <div>
+                  <h3>Test your ideas</h3>
+                  <p>Build an AI solution, pitch a venture or solve a business case with your team.</p>
+                </div>
+                <span class="path-link">Competitions</span>
+              </a>
+
+              <a href="workshops.html" class="path-card reveal">
+                <canvas class="sculpture" data-shape="1" aria-hidden="true"></canvas>
+                <div>
+                  <h3>Learn by doing</h3>
+                  <p>Try a new skill in a workshop, then ask a practitioner how they use it at work.</p>
+                </div>
+                <span class="path-link">Workshops</span>
+              </a>
+
+              <a href="events.html?category=fun" class="path-card reveal">
+                <canvas class="sculpture" data-shape="2" aria-hidden="true"></canvas>
+                <div>
+                  <h3>Meet your people</h3>
+                  <p>Find a mentor at ConnectX or crack clues together inside the Escape Room.</p>
+                </div>
+                <span class="path-link">Community</span>
+              </a>
+            </div></div><div class="record"><h3 class="eyebrow">COMET ’26 in numbers</h3>
+  <svg class="track" viewBox="0 0 1000 90" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="fade"><stop stop-color="#8853ff" stop-opacity="0"/><stop offset=".3" stop-color="#8a57dd"/><stop offset=".55" stop-color="#ddb8ff"/><stop offset=".8" stop-color="#7966ff"/><stop offset="1" stop-color="#7966ff" stop-opacity="0"/></linearGradient></defs>
+  <path id="arc" d="M0 80 Q500 -53 1000 80" fill="none" stroke="url(#fade)" stroke-width="1.3"/><circle r="3" fill="white"><animateMotion dur="11s" repeatCount="indefinite"><mpath href="#arc"/></animateMotion></circle><circle r="2" fill="#b49bff"><animateMotion begin="-6s" dur="11s" repeatCount="indefinite"><mpath href="#arc"/></animateMotion></circle></svg>
+        <div class="metrics-row reveal" aria-label="COMET ’26 in numbers">
+          <div class="metric">
+            <strong data-count="1500" data-suffix="+">1,500+</strong>
+            <span>Participants</span>
+          </div>
+          <div class="metric">
+            <strong data-count="15" data-suffix="+">15+</strong>
+            <span>Industry &amp; creator speakers</span>
+          </div>
+          <div class="metric">
+            <strong data-count="20" data-suffix="">20</strong>
+            <span>Practitioner-led workshops</span>
+          </div>
+          <div class="metric">
+            <strong data-count="10" data-suffix="+">10+</strong>
+            <span>Flagship competitions</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         EVENTS — Zero Scroll-Jump Filters + In-Place "View More"
+         ==================================================================== -->
+    <section class="band feature"><div class="wrap"><div class="workpreview reveal">
+<div><span class="eyebrow">Hands-on learning</span><h2 class="h2">Inside the <em>workshops</em></h2><p class="lead">Work through real examples with practitioners, then try the techniques yourself.</p><a class="btn btn-white" href="workshops.html">Explore workshops</a></div>
+<a href="workshops.html" class="poster"><img src="assets/images/workshop-preview.webp" loading="lazy" alt="Robotics and prototyping workshop"></a></div></div></section>
+<section class="band feature" id="events"><div class="wrap center"><span class="eyebrow">COMET ’27</span><h2 class="h2 reveal">Featured <em>events</em></h2>
+<div class="deck reveal" id="deck"></div><div class="deckctrl"><button id="prev" aria-label="Previous event">‹</button><a class="btn btn-white" href="events.html">View all events</a><button id="next" aria-label="Next event">›</button></div></div></section><section class="band band-glow-right" id="speakers">
+      <div class="wrap">
+        <div class="speakers-head reveal">
+          <div>
+            <span class="eyebrow">Past Editions · Earlier COMET Guests</span>
+            <h2 class="h2">Past Speakers &amp; <em>Creators’ Conclave</em></h2>
+            <p class="lead">
+              A look at the industry leaders, founders, and creators who took the stage in earlier editions of COMET.
+            </p>
+          </div>
+          <div class="speaker-tabs" id="speaker-tabs" role="tablist" aria-label="Filter past speakers">
+            <button type="button" class="pill active" data-sp-tab="exclusive">Exclusive Speakers</button>
+            <button type="button" class="pill" data-sp-tab="creators">Creators’ Conclave</button>
+            <button type="button" class="pill" data-sp-tab="all">All</button>
+          </div>
+        </div>
+
+        <div class="lineup-banner reveal">
+          <div class="lineup-banner-left">
+            <span class="lineup-dot" aria-hidden="true"></span>
+            <strong>COMET ’27 speaker lineup will be revealed soon.</strong>
+          </div>
+          <a href="mailto:comet_cdc@iitr.ac.in?subject=COMET%20%E2%80%9927%20%E2%80%94%20Speaker%20Nomination" class="btn btn-ghost btn-sm">
+            Nominate a speaker
+          </a>
+        </div>
+
+        <div class="speakers-grid-cards reveal" id="speakers-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PAST EDITIONS — Combined Stellar Highlights & Past Memories
+         ==================================================================== -->
+    <section class="band band-glow-left" id="highlights">
+      <div class="wrap">
+        <div class="reveal">
+          <span class="eyebrow">From Earlier Editions · Highlights &amp; Memories</span>
+          <h2 class="h2">Relive past <em>editions</em></h2>
+          <p class="lead">
+            Highlights and campus memories from earlier COMET editions at IIT Roorkee — setting the stage for COMET ’27.
+          </p>
+        </div>
+
+        <div class="highlights-bento reveal">
+          <!-- Stellar Highlights Film -->
+          <div class="highlight-film">
+            <video id="highlights-video" autoplay muted loop playsinline preload="metadata"></video>
+            <div class="film-hud">
+              <div class="film-top">
+                <span class="film-tag"><i></i> Past Edition Aftermovie</span>
+              </div>
+              <div class="film-bottom">
+                <div>
+                  <h3>COMET Highlights</h3>
+                  <p>IIT Roorkee · Previous Editions</p>
+                </div>
+                <div class="film-ctrls">
+                  <button type="button" class="film-btn" id="vid-mute">Unmute</button>
+                  <button type="button" class="film-btn" id="vid-play">Pause</button>
+                  <button type="button" class="film-btn" id="vid-fs">Fullscreen</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Compact 2x2 Past Memories beside the Aftermovie -->
+          <div class="memories-side" id="memories-side"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         VOICES OF COMET (Past Guest Testimonials)
+         ==================================================================== -->
+    <section class="band band-glow-center" id="voices">
+      <div class="wrap partners-head reveal">
+        <span class="eyebrow">Past Guest Testimonials</span>
+        <h2 class="h2">Voices of <em>COMET</em></h2>
+      </div>
+
+      <div class="voices-marquee reveal" id="voices-marquee" aria-label="Voices of COMET testimonials"></div>
+    </section>
+
+    <!-- ====================================================================
+         PAST COLLABORATIONS
+         ==================================================================== -->
+    <section class="band band-glow-center" id="partners">
+      <div class="wrap partners-head reveal">
+        <span class="eyebrow">Ecosystem</span>
+        <h2 class="h2">Past <em>collaborations</em></h2>
+        <p class="lead" style="text-align:center">
+          Teams and organisations that have partnered with COMET across workshops, competitions and talks.
+        </p>
+      </div>
+
+      <div class="marquee" id="partner-marquee" aria-label="Past partner logos"></div><div class="center"><a class="btn btn-ghost" href="contact.html?topic=Partnership">Partner with us</a></div>
+    </section>
+
+    <!-- ====================================================================
+         FAQS — Consistent Heading Scale + Clean Card Accordion
+         ==================================================================== -->
+    <section class="band" id="faq">
+      <div class="wrap">
+        <div class="questions reveal"><h2 class="h2 center">Frequently asked <em>questions</em></h2>
+  <div id="faq-list"></div><p>Still have questions? <a href="contact.html">Contact us</a></p></div>
+  </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER — Cosmic COMET Horizon CTA + Directory + IITR Map + Wordmark
+       ====================================================================== -->
+  <footer class="footer" id="contact">
+    <div class="footer-hero">
+      <div class="footer-hero-art" aria-hidden="true"></div>
+      <div class="wrap footer-hero-inner reveal">
+        
+        <h2 class="h2" style="max-width:580px;margin-top:12px">Begin your career odyssey at <em>COMET ’27</em></h2>
+        <p class="lead" style="max-width:460px;text-align:center">Two days of competitions, hands-on workshops, and candid conversations with leaders at IIT Roorkee.</p>
+        <button type="button" class="btn btn-brand js-register">Register Now<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="footer-brand"><span class="footer-dates">13–14 February 2027</span>
+          <a class="footer-email" href="mailto:comet_cdc@iitr.ac.in">comet_cdc@iitr.ac.in</a>
+          <div class="footer-socials" aria-label="Social links">
+          <a class="social-icon-link" href="https://www.linkedin.com/company/career-development-cell-iit-roorkee/posts/?feedView=all" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z" /></svg>
+          </a>
+          <a class="social-icon-link" href="https://www.instagram.com/cdc_iitr/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" /></svg>
+          </a></div>
+        </div>
+        <div class="footer-top">
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="index.html#speakers">Speakers</a></li>
+            <li><a href="index.html#highlights">Highlights</a></li>
+            <li><a href="index.html#partners">Partners</a></li>
+            <li><a href="members.html">Members</a></li><li><a href="contact.html">Contact</a></li><li><a href="index.html#faq">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Programme</h4>
+          <ul>
+            <li><a href="events.html?category=competitions">Competitions</a></li>
+            <li><a href="workshops.html">Sessions &amp; Workshops</a></li>
+            <li><a href="events.html?category=fun">Networking &amp; Fun</a></li>
+            <li><a href="index.html" class="js-register">Register Now</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Team COMET</h4>
+          <div class="team-list" id="team-list"></div>
+        </div>
+
+        <div class="footer-col footer-map-col">
+          <h4>Visit campus</h4>
+          <div class="footer-map-card">
+            <iframe loading="lazy"
+              id="iitr-map"
+              title="IIT Roorkee Campus Location Map"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+            <a class="footer-map-cap" href="https://maps.google.com/?q=IIT+Roorkee+Uttarakhand+India" target="_blank" rel="noopener">
+              <span>Main Campus, IIT Roorkee</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="copyright-text">© 2027 COMET · IIT Roorkee. All rights reserved.</span>
+        <a class="top-link" href="#top">Back to top <svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal & Toast -->
+  <dialog class="modal" id="modal" aria-labelledby="modal-title">
+    <button type="button" class="modal-x" id="modal-close" aria-label="Close"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    <div class="modal-body" id="modal-body"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="comet-cursor" id="comet-cursor" aria-hidden="true"><img src="assets/icons/comet-emblem.png" alt="" /></div>
+
+  <script src="js/comet.js"></script><script src="js/orbit.js"></script></body></html>
